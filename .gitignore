@@ -1,0 +1,21 @@
+# 构建产物
+*.exe
+*.dll
+dist/
+backend/dist/
+
+# 运行时数据（本地库，不进版本控制）
+backend/*.db
+backend/logs/
+backend/data/
+
+# 依赖与编辑器
+node_modules/
+frontend/node_modules/
+.vscode/
+.idea/
+
+# 本地环境与凭据（含明文口令，不进版本控制）
+backend/conf/.env
+backend/conf/config.yaml
+**/.env
